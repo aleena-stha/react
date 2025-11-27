@@ -1,0 +1,19 @@
+body {
+  font-family: 'Montserrat', sans-serif; /* A more modern, bold font */
+  background-color: #ffefd5; /* Bright, warm peach color */
+  color: #222; /* Stronger dark color for contrast */
+}
+
+h1, h2 {
+  color: #852705; /* Vibrant orange-red */
+  text-transform: uppercase; /* Adds emphasis */
+}
+
+button {
+  background-color: #0a460a; /* Bright green for action */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
